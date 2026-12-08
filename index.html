@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MARVEL UNIVERSE – MCU Movie Guide</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">MARVEL UNIVERSE</a>
+      <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="phase1.html">Phase One</a></li>
+        <li><a href="phase2.html">Phase Two</a></li>
+        <li><a href="phase3.html">Phase Three</a></li>
+        <li><a href="phase4.html">Phase Four</a></li>
+        <li><a href="phase5.html">Phase Five</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>EXPLORE THE <span>MARVEL</span> UNIVERSE</h1>
+        <p>The Marvel Cinematic Universe (MCU) is a shared film universe that follows heroes like Iron Man, Captain America, Thor and the Guardians of the Galaxy. Its movies are grouped into official phases, each one building on the last. Pick a phase to browse its movies in release order.</p>
+        <a class="btn" href="phase1.html">Start with Phase One</a>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">The Five Phases</h2>
+        <p class="section-sub">Choose a phase to see its movies, cast, IMDb ratings and trailers.</p>
+        <div class="phase-grid">
+        <article class="phase-card">
+          <div class="phase-img"><img src="https://upload.wikimedia.org/wikipedia/en/8/8a/The_Avengers_%282012_film%29_poster.jpg" alt="Phase One" referrerpolicy="no-referrer"><span class="phase-num">1</span></div>
+          <div class="phase-body">
+            <h3>Phase One</h3>
+            <span class="phase-years">2008 – 2012</span>
+            <p>Where it all began: the first heroes are introduced and unite in The Avengers.</p>
+            <a class="btn" href="phase1.html">Explore Phase</a>
+          </div>
+        </article>
+        <article class="phase-card">
+          <div class="phase-img"><img src="https://upload.wikimedia.org/wikipedia/en/f/ff/Avengers_Age_of_Ultron_poster.jpg" alt="Phase Two" referrerpolicy="no-referrer"><span class="phase-num">2</span></div>
+          <div class="phase-body">
+            <h3>Phase Two</h3>
+            <span class="phase-years">2013 – 2015</span>
+            <p>The universe expands into the cosmos, and the Avengers face a threat of their own making.</p>
+            <a class="btn" href="phase2.html">Explore Phase</a>
+          </div>
+        </article>
+        <article class="phase-card">
+          <div class="phase-img"><img src="https://upload.wikimedia.org/wikipedia/en/4/4d/Avengers_Infinity_War_poster.jpg" alt="Phase Three" referrerpolicy="no-referrer"><span class="phase-num">3</span></div>
+          <div class="phase-body">
+            <h3>Phase Three</h3>
+            <span class="phase-years">2016 – 2019</span>
+            <p>Heroes divide in Civil War and the Infinity Saga reaches its climax in Infinity War and Endgame.</p>
+            <a class="btn" href="phase3.html">Explore Phase</a>
+          </div>
+        </article>
+        <article class="phase-card">
+          <div class="phase-img"><img src="https://upload.wikimedia.org/wikipedia/en/0/00/Spider-Man_No_Way_Home_poster.jpg" alt="Phase Four" referrerpolicy="no-referrer"><span class="phase-num">4</span></div>
+          <div class="phase-body">
+            <h3>Phase Four</h3>
+            <span class="phase-years">2021 – 2022</span>
+            <p>New heroes arrive and the multiverse opens up after the events of Endgame.</p>
+            <a class="btn" href="phase4.html">Explore Phase</a>
+          </div>
+        </article>
+        <article class="phase-card">
+          <div class="phase-img"><img src="https://upload.wikimedia.org/wikipedia/en/1/13/The_Fantastic_Four_First_Steps_poster.jpg" alt="Phase Five" referrerpolicy="no-referrer"><span class="phase-num">5</span></div>
+          <div class="phase-body">
+            <h3>Phase Five</h3>
+            <span class="phase-years">2023 – 2025</span>
+            <p>The multiverse saga continues as old and new heroes face bigger threats.</p>
+            <a class="btn" href="phase5.html">Explore Phase</a>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+    <section class="section signup">
+      <div class="container">
+        <h2 class="section-title">Join the Universe</h2>
+        <p class="section-sub">Create a free fan account. Your data is only checked in the browser and is not saved anywhere.</p>
+        <form id="signup-form" class="signup-form" novalidate>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Tony Stark">
+          <p class="error" id="name-error"></p>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="tony@stark.com">
+          <p class="error" id="email-error"></p>
+
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter a strong password">
+          <p class="error" id="password-error"></p>
+          <ul class="rules">
+            <li id="rule-length">At least 8 characters</li>
+            <li id="rule-upper">One uppercase letter (A-Z)</li>
+            <li id="rule-lower">One lowercase letter (a-z)</li>
+            <li id="rule-number">One number (0-9)</li>
+            <li id="rule-special">One special character (! @ # $ ...)</li>
+          </ul>
+
+          <label for="confirm">Confirm Password</label>
+          <input type="password" id="confirm" placeholder="Repeat the password">
+          <p class="error" id="confirm-error"></p>
+
+          <button type="submit" class="btn">Join Now</button>
+          <p class="success" id="success-msg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <p><strong>MARVEL UNIVERSE</strong></p>
+      <p>A fan-made guide to the Marvel Cinematic Universe. Marvel and all related names and images belong to their respective owners.</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
